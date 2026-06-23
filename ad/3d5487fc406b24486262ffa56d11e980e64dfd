@@ -1,0 +1,20 @@
+packages/gooddata-eval/src/gooddata_eval/cli/main.py
+  s_9a1ea159e72769::t_4c4a0896286d73 6
+  s_9a1ea159e72769::t_d57e6d8cd72e23 143-149,152-153,157-158,177-178
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.11",
+  "base_commit_sha": "ad3d5487fc406b24486262ffa56d11e980e64dfd",
+  "prompts": {},
+  "sessions": {
+    "s_9a1ea159e72769": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6e135d8a-8534-4597-a606-57c0f3a745b7",
+        "model": "claude-opus-4-6"
+      },
+      "human_author": "macekond <macekond@users.noreply.github.com>"
+    }
+  }
+}
